@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net472</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>HearthstoneNetworkRescue</AssemblyName>
+    <RootNamespace>HearthstoneNetworkRescue</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <LangVersion>10</LangVersion>
+    <Nullable>disable</Nullable>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\tracert_plugin.dll" LogicalName="HearthstoneNetworkRescue.tracert_plugin.dll" />
+    <EmbeddedResource Include="..\..\docs\GPT-SELF-HELP-PROMPT.zh-CN.md" Link="Resources\GPT-SELF-HELP-PROMPT.zh-CN.md" LogicalName="HearthstoneNetworkRescue.GptValidationPrompt.zh-CN.md" WithCulture="false" />
+  </ItemGroup>
+</Project>
